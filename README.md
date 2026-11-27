@@ -109,7 +109,7 @@ agentmesh-mcp/
 
 ```bash
 # Clone the repository
-git clone https://github.com/chethan-raj-b511ba1b/agentmesh-mcp.git
+git clone https://github.com/Chethan-Raj-D-S/agentmesh-mcp.git
 cd agentmesh-mcp
 
 # Run full test suite (100% offline, zero API keys required)
@@ -117,4 +117,25 @@ pytest tests/ -v
 
 # Run the live interactive demonstration
 python examples/run_demo.py
+
+# Launch standard JSON-RPC 2.0 stdio MCP Server
+python -m agentmesh.server
+```
+
+---
+
+## 4. Model Context Protocol & AI Agent Skill Integration
+
+AgentMesh-MCP is packaged with an official **`SKILL.md`** specification, making it instantly installable into **Claude Code**, **Cursor**, **Windsurf**, and **Copilot**:
+
+```json
+{
+  "mcpServers": {
+    "agentmesh": {
+      "command": "python",
+      "args": ["-m", "agentmesh.server"],
+      "cwd": "/path/to/agentmesh-mcp"
+    }
+  }
+}
 ```
